@@ -1,0 +1,1 @@
+{"width": 24, "gain": 0.8445838851419194, "lr": 0.0004676252392271496, "steps": 384, "quality_gain": 0.0, "directional": false, "car_gain": 0.35, "box_guidance": false, "shared_spike_width": 32, "postfusion_trial": 124}
